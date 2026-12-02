@@ -320,9 +320,6 @@ main() {
     init_screen
     init_pipes
 
-    # any key press exits the loop and this script
-    trap 'break 2' INT
-
     local i
     while REPLY=; do
         read -t 0.0$((1000 / f)) -n 1 2>/dev/null
